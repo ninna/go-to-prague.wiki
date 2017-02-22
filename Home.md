@@ -1,6 +1,6 @@
 # Test plan for Result page
 ## Assumptions
-I assume that the functionality is thoroughly tested in lower layers. My main focus here is to test that the different features work well together and display one consistent state. 
+I assume that the functionality is thoroughly tested in lower layers. My main focus here is to test that the different features work well together and display one consistent state. In a real scenario I would need to have full knowledge of the requirements, but for now I am just testing the application as if the current state would be the accepted.
 
 ## What to focus on
 Three of the components on the result page control the search, and two of them present the result (see [components to test](Components-to-test)). The main thing to test here is that the two components that display the result are showing two views of the same result, which is defined by the three search components, search panel, filter column and priority panel. 
